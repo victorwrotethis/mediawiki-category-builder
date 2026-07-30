@@ -3,6 +3,12 @@
     "query": {
         "allcategories": [
             {
+                "category": "Architecture"
+            },
+            {
+                "category": "Armor"
+            },
+            {
                 "category": "Asset Development"
             },
             {
@@ -34,6 +40,9 @@
             },
             {
                 "category": "Clothing Catalogues"
+            },
+            {
+                "category": "Clutter"
             },
             {
                 "category": "Common"
@@ -147,6 +156,9 @@
                 "category": "Eye of Argonia"
             },
             {
+                "category": "Faces"
+            },
+            {
                 "category": "Factions"
             },
             {
@@ -175,6 +187,9 @@
             },
             {
                 "category": "Formatting templates"
+            },
+            {
+                "category": "Furniture"
             },
             {
                 "category": "Giants"
@@ -241,6 +256,9 @@
             },
             {
                 "category": "Jehanna"
+            },
+            {
+                "category": "Keptu-Quey"
             },
             {
                 "category": "Landmarks (Skyrim)"
@@ -429,6 +447,9 @@
                 "category": "Settlements (Skyrim)"
             },
             {
+                "category": "Ships"
+            },
+            {
                 "category": "Shornhelm"
             },
             {
@@ -499,6 +520,9 @@
             },
             {
                 "category": "Wayrest"
+            },
+            {
+                "category": "Weapons"
             },
             {
                 "category": "Witches"
